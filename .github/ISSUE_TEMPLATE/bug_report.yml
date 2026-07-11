@@ -1,0 +1,76 @@
+name: 🐛 Something isn't working
+description: Report a problem with the Lingo Mark browser extension.
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Lingo Mark! **Two quick things to try first:**
+        - **Reload the page, then click _Clip this page_ again.** A tab that was open before the extension was installed or updated needs one refresh before it can be clipped.
+        - The extension **can't clip browser pages** like `chrome://…`, the Chrome Web Store, or the PDF viewer.
+
+        If it still doesn't work, tell us what happened below.
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What did you expect to happen, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: What page were you trying to clip?
+      description: Paste the URL, or describe the kind of page (a news article, a `chrome://` page, a PDF…).
+      placeholder: https://example.com/article
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Went to …
+        2. Clicked the Lingo Mark toolbar icon
+        3. Clicked "Clip this page"
+        4. Saw …
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Brave
+        - Firefox
+        - Other (say which above)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Extension version
+      description: The version of the release you downloaded (e.g. v1.1.1).
+      placeholder: v1.1.1
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message or screenshot
+      description: Copy any error text, and drag a screenshot of the popup in here if you can.
+  - type: dropdown
+    id: reload-helped
+    attributes:
+      label: Did reloading the page and clicking Clip again help?
+      options:
+        - Haven't tried it
+        - Yes — reloading fixed it
+        - No — still broken after a reload
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I'm on the latest release
+        - label: I've connected my account or set an API key in the extension options

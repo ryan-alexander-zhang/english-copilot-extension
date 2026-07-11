@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Install & troubleshooting
+    url: https://github.com/ryan-alexander-zhang/lingo-mark-extension#download--install
+    about: How to install the extension and fix the most common problems — please check here first.
+  - name: 🌐 Open Lingo Mark
+    url: https://english-copilot-web.vercel.app
+    about: The web app — sign in, and manage your library and wordbooks.
